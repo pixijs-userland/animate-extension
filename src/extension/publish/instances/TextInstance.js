@@ -46,6 +46,7 @@ const STYLE_PROPS = {
     strokeThickness : 't',
     wordWrap : 'w',
     wordWrapWidth : 'd',
+    boundsHeight:'k',
     lineHeight : 'l',
     dropShadow : 'h',
     dropShadowColor : 'c',
@@ -105,6 +106,7 @@ p.renderContent = function(renderer)
     {
         options.wordWrap = true;
         options.wordWrapWidth = this.initFrame.bounds.width;
+        options.boundsHeight = this.initFrame.bounds.height;
     }
 
     // Replace the long names with the shortened names

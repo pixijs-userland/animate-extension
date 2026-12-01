@@ -3,7 +3,7 @@
 	name="Pixi Animate"
 	id="com.jibo.PixiAnimate"
 	requires-restart="true"
-	version="2.0.7"
+	version="2.0.8"
 	icon="logo.png">
 	<author name="Pixi Animate"/>
 	<description>
