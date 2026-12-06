@@ -143,7 +143,7 @@ p.addToFrame = function(frameIndex, command)
     frame.addCommand(command);
 
     // Remove empty frames
-    if (!Object.keys(frame).length)
+    if (!frame.hasValues)
     {
         delete this.frames[frameIndex];
     }
